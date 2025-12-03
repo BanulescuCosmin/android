@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Movies>
+	<Movie>
+		<title> Prince of Persia </title>
+		<releaseDate> 16-11-2001 </releaseDate>
+		<profit>974</profit>
+		<movieGenre> Fantasy </movieGenre>
+		<platform> HBO </platform>
+	</Movie>
+
+	<Movie>
+		<title> Ghost </title>
+		<releaseDate> 15-11-2005 </releaseDate>
+		<profit>879</profit>
+		<movieGenre> Fantasy </movieGenre>
+		<platform> HBO </platform>
+	</Movie>
+
+	<Movie>
+		<title> Batman </title>
+		<releaseDate> 04-06-2001 </releaseDate>
+		<profit>796</profit>
+		<movieGenre> Fantasy </movieGenre>
+		<platform> HBO </platform>
+	</Movie>
+
+	<Movie>
+		<title> Spiderman </title>
+		<releaseDate> 18-11-1999 </releaseDate>
+		<profit>896</profit>
+		<movieGenre> Fantasy </movieGenre>
+		<platform> HBO </platform>
+	</Movie>
+</Movies>
