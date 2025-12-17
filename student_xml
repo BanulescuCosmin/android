@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Students>
+	<Student>
+		<name> Andrei </title>
+		<age> 21 </age>
+		<grades>8</grades>
+		<enrolmentDate> 15-11-2005 </enrolmentDate>
+	</Student>
+
+		<Student>
+		<name> Cosmin </title>
+		<age> 33 </age>
+		<grades>6</grades>
+		<enrolmentDate> 12-12-2005 </enrolmentDate>
+	</Student>
+
+	<Student>
+		<name> Costibng </title>
+		<age> 11 </age>
+		<grades>5.5</grades>
+		<enrolmentDate> 11-11-2005 </enrolmentDate>
+	</Student>
+
+		<Student>
+		<name> Vasile </title>
+		<age> 44 </age>
+		<grades>7.5</grades>
+		<enrolmentDate> 01-11-2005 </enrolmentDate>
+	</Student>
+</Students>
